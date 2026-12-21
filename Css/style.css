@@ -1,0 +1,771 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+     font-family: "Exo2", sans-serif;
+}
+
+.container{
+    width: 85%;
+    margin: auto;
+}
+
+/* start style navbar  */
+.navbar {
+     position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    
+    background-color: #F5F3FF;
+    
+}
+
+
+.navbar .list1{
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 10px;
+    align-items: center;
+
+}
+
+.navbar .card1 i{
+    background-color: #8B5CF6;
+    color: white;
+    font-size: 25px;
+    padding: 10px;
+    border-radius: 25%;
+      width: 50px;
+    margin: auto;
+    
+
+}
+
+.navbar .card1{
+     display:flex;
+     flex-wrap: nowrap;
+     gap: 10px;
+     justify-content: space-around;
+     align-items: center;
+     background-color: #F5F3FF;
+     padding: 20px 30px;
+     
+     
+}
+
+ul{
+    list-style: none;
+}
+.navbar .list2 a{
+     text-decoration:none;
+    color: black;
+    padding-right: 10px;
+}
+
+/* end style navbar  */
+
+/* start of part1  */
+ .part1 .card2 {
+border-radius: 5%;
+border-color: #F1F2F4;
+border: 2px solid #E5E7EB;
+margin-top: 140px;
+margin-left: 50px;
+width: 50%;
+position: relative;
+
+
+
+}
+.part1 .card2 img{
+    width: 100%;
+    padding: 10px;
+    border-radius: 5%;
+}
+.part1 .card2 p{
+color: white;
+font-weight: 900;
+font-size: 20px;
+background-color: #9157FE;
+border-radius: 15px;
+width: 20%;
+padding: 10px ;
+text-align: center;
+position: absolute;
+top: 50;
+left: 20;
+
+}
+
+.part1 .container{
+     display: flex;
+    flex-wrap: nowrap;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+
+}
+ 
+
+.part1 .card3 .text p{
+    color: #F8F1FF;
+font-weight: 900;
+font-size: 15px;
+background-color: #A684FF;
+border-radius: 15px ;
+width: 120px;
+padding: 7px ;
+text-align: center;
+margin-top: 100px;
+
+}
+
+.card3{
+    width: 50%;
+    padding: 20px;
+    margin-top: 10px;
+  
+}
+
+.card3 .text{
+     display: flex;
+    flex-wrap: nowrap;
+    gap: 20px;
+    align-items: center;
+}
+.card3 .text2 h1{
+    font-size: 45px ;
+    padding: 10px ;
+
+}
+.card3 .text2 p{
+    font-size: 20px ;
+    padding: 10px ;
+
+}
+
+
+.card3 .text3 {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 20px;
+    align-items: center;
+    padding: 10px;
+    
+}
+
+.card3 .text3 h2 {
+    text-decoration:line-through;
+    font-weight: 200;
+
+}
+.card3 .text3 p {
+    color: red;
+    background-color: #FFE2E2;
+    border-radius: 15px;
+    padding: 5px 10px;
+}
+.text4 p {
+   padding: 10px;
+   margin-bottom: 10px;
+}
+.text4 h2{
+    padding: 10px;
+   
+}
+.colorone{
+    color: white;
+    background-color: #8E51FF;
+    margin: 20px;
+    border-radius: 30px;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+    padding: 5px;
+    text-align: center;
+    width: 90%;
+}
+
+.colortwo{
+    border: 2px solid #E5E7EB;
+     display: flex;
+    flex-wrap: nowrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    padding:5px;
+     width: 90%;
+     margin: 20px;
+}
+
+
+/* end of part one  */
+
+
+/* start of part two  */
+.part2  {
+    background-color: #F7F5FF;
+    margin-top: 150px;
+    padding-bottom: 60px;
+}
+
+
+.part2 .card4{
+text-align: center;
+margin: 50px;
+padding-top: 20px;
+
+}
+.part2 .card4 h1{
+    margin-top: 20px;
+    padding-bottom: 10px;
+}
+
+.part2 .inner-smallsection .small-section1{
+display: flex;
+flex-wrap: nowrap;
+justify-content: center;
+align-items: center;
+gap: 20px;
+border-radius: 10px ;
+margin: 10px 0 ;
+}
+
+.part2 .inner-smallsection .small-section2{
+display: flex;
+flex-wrap: nowrap;
+justify-content: center;
+align-items: center;
+gap: 20px;
+border-radius: 10px ;
+margin: 20px 0 ;
+}
+.part2 .inner-smallsection .item1 i,
+.part2 .inner-smallsection .item2 i,
+.part2 .inner-smallsection .item3 i,
+.part2 .inner-smallsection .item4 i,
+.part2 .inner-smallsection .item5 i,
+.part2 .inner-smallsection .item6 i  
+ {
+    font-size: 30px;
+    padding: 20px 15px;
+    border-radius: 25%;
+    width: 70px;
+    margin: 10px 0;
+    text-align: center;
+}
+
+.part2 .inner-smallsection .item1 i {
+    background-color: #EDE9FE;
+    color: #7F22FE;
+}
+
+.part2 .inner-smallsection .item2 i {
+    background-color: #CEFAFE;
+    color: #007595;
+}
+
+.part2 .inner-smallsection .item3 i {
+    background-color: #D0FAE5;
+    color: #007A55;
+}
+.part2 .inner-smallsection .item4 i {
+    background-color:#FFEDD4;
+    color: #CA3500;
+}
+.part2 .inner-smallsection .item5 i {
+    background-color: #DFF2FE;
+    color: #0069A8;
+}
+.part2 .inner-smallsection .item6 i {
+    background-color: #FEE0E3;
+    color: #C70237;
+}
+
+.part2 .item1,
+.part2 .item2,
+.part2 .item3,
+.part2 .item4,
+.part2 .item5,
+.part2 .item6
+ {
+    width: calc(100% / 3);
+    background-color: white;
+    border-radius: 15px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 15px;
+}
+.part2 .section1 .explore-section .explore-text{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 30px 50px ;
+}
+
+
+.part2 .section1 .explore-section {
+
+    font-size: 20px;
+    background-color: #7F22FE;
+    color: white;
+  padding: 10px;
+    display: flex;
+flex-wrap: nowrap;
+justify-content: space-between;
+align-items: center;
+border-radius: 20px;
+margin-top: 50px;
+
+
+
+}
+
+.part2 .section1 .explore-section .explore-a a{
+  background-color: white;
+  color: #9140ed;
+    text-align: center;
+   
+     margin-right: 25px;
+     padding: 15px 30px ;
+     border-radius: 20px;
+     font-size: 20px;
+     font-weight: 700;
+    
+     text-decoration: none;
+  
+}
+
+/* end of part2 */
+
+
+/* start of part3 */
+
+.part3 .container{
+text-align: center;
+margin-top: 100px;
+}
+.part3 .first-part {
+    margin-bottom:40px;
+}
+.part3 .first-part h2 {
+    font-weight: 700px;
+    margin: 10px ;
+    font-size: 35px;
+}
+.part3 .first-part p {
+
+    font-size: 20px;
+    font-weight: 10px;
+}
+
+.review {
+    width: 100%;
+    border:2px solid #EBEBEF;
+    padding:40px 20px 50px 20px;
+    border-radius: 15px;
+    text-align: center;
+    margin-top: 20px;
+}
+.review .stars i{
+    color: #FDC700;
+    font-size: 20px;
+    padding-bottom: 10px;
+}
+.review .stars h2{
+    font-size: 50px;
+    padding-bottom: 10px;
+}
+
+
+.part3 .card5{
+     position: sticky;
+    top: 20px;
+    align-self: flex-start;
+    
+}
+.part3 .rate {
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: column;
+    gap: 15px;
+    padding: 30px 20px;
+}
+
+.part3 .rate-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: nowrap;
+}
+
+.part3 .number {
+    width: 15px;
+}
+
+.part3 .rate-row i {
+    width: 15px;
+    font-size: 12px;
+
+}
+
+.part3 .rating-track {
+    width: 270px;
+    height: 15px;
+    background-color: #E5E7EB;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.part3 .rating-fill {
+    height: 100%;
+    background-color: #EAB308;
+    border-radius: 20px;
+}
+
+.part3 .percentage {
+    width: 40px;
+}
+
+.rate2  {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 50px;
+    padding: 30px 20px 0 20px;
+}
+.rate2 .percantage h3{
+    font-size:25px
+}
+.part3 .person{
+
+border-radius: 10px;
+display: flex;
+flex-wrap: nowrap;
+padding: 20px;
+gap: 10px;
+
+
+}
+
+.part3 .person i{
+    color: #FDC700;
+}
+.part3 .person img{
+    width: 10%;
+    height: 10%;
+    border-radius: 100px;
+    border: #7F22FE solid 2px;
+}
+.part3 .whole
+{
+    width:100%;
+border-radius: 10px;
+border: 2px solid #EBEBEF;
+display: flex;
+flex-direction: column;
+gap: 10px;
+flex-wrap: nowrap;
+padding-top: 10px;
+}
+
+.time{
+    margin-left: 250px;
+}
+.part3 .time p.color {
+    color: #732FCA;
+    background-color: #EDE9FE;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 12px;
+    font-weight: 700;
+
+}
+.part3 .time p {
+    padding: 10px 0 0 20px;
+
+}
+.part3 .whole .opion p{
+     padding: 20px;
+     font-size: 20px;
+     margin-bottom: 10px;
+
+}
+.person-rate{
+    display: flex;
+    gap: 5px;
+    flex-wrap: nowrap;
+}
+ .person-name{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+ }
+.part3 .cards-to {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 20px;
+    align-items: stretch;
+}
+
+.part3 .reviews-list {
+    width: 65%;
+    display: flex;
+    flex-direction: column;
+  
+
+}
+.part3{
+    margin-bottom: 100px;
+}
+
+/* end part3  */
+.part4 .setup-text{
+    text-align: center;
+    padding: 30px;
+    
+    
+
+}
+
+.part4 .setup-text h2 {
+    font-weight: 700px;
+    margin: 20px ;
+    font-size: 35px;
+    padding-bottom: 10px;
+}
+.part4 .setup-text p {
+
+    font-size: 20px;
+    font-weight: 10px;
+    
+
+}
+.part4{
+    background-color: #F7F5FF;
+    margin-top: 10px;
+    padding-bottom: 30px;
+}
+
+.part4 .product {
+    width:25%; 
+    border:solid 2px #EFF0F5 ;
+    border-radius: 20px;
+    background-color: white;
+    
+    
+
+}
+.part4 .theproducts {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+.part4 .product img {
+    width:90%; 
+    text-align: center;
+    border-radius: 20px;
+    padding: 10px;
+    margin: 15px;
+    
+}
+.part4 .product .style {
+     position: relative;
+     text-align: center;
+}
+.part4 .product .style p{
+    background-color: #00BBA7;
+    color: white;
+    font-size: 15px;
+    font-weight: 100;
+    border-radius: 10px;
+    padding: 5px 10px;
+    position: absolute;
+    top: 40;
+    left: 40;
+   
+}
+.part4 .style2{
+    padding: 10px 10px 20px 20px ;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 10px;
+}
+.part4 .style2 h4{
+  font-size: 25px;
+}
+.part4 .style2 button{
+    padding: 10px;
+    font-size: 15px;
+    background-color: #8E51FF;
+    color: white;
+    border-radius: 15px;
+    font-weight: 500;
+    border: white solid 0px;
+    margin-right: 10px;
+}
+
+
+
+.part4 .style2 .price {
+   display: flex;
+   flex-direction: row;
+   flex-wrap: nowrap;
+  
+   justify-content: space-between;
+
+}
+
+.part4 .view{
+     border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    margin: 30px;
+}
+
+.part4 .view a{
+   
+    color:#A66BF1;
+    text-decoration: none;
+    border-radius: 30px;
+    padding: 15px 25px;
+    text-align: center;
+    border: solid 2px #A66BF1 ;
+    font-weight: 700;
+    font-size: 15px;
+
+}
+/* 
+end of part4 */
+.part5{
+    background-color: #101828;
+}
+
+.part5 .logo2 i{
+    background-color: #8B5CF6;
+    color: white;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 25%;
+      width: 45px;
+      text-align: center;
+  
+    
+
+}
+
+.part5 .logo2 h2{
+    color: white;
+    font-size: 25px;
+    padding-top: 10px;
+
+}
+
+.part5 .logo2{
+    display: flex;
+    gap: 10px;
+    flex-wrap: nowrap;
+    padding: 20px;
+    padding-top: 30px;
+
+}
+
+.part5 .deatils{
+    width: 25%;
+    margin-left: 10px;
+}
+.part5 .deatils p{
+    color: white;
+    font-size: 15px;
+    padding: 10px;
+
+}
+
+
+.part5 .icons2 i{
+    color: white;
+    background-color: #1E2939;
+   font-size: 15px;
+    padding: 10px;
+    border-radius: 25%;
+      width: 40px;
+      text-align: center;
+margin: 10px;
+    }
+
+    .part5 .textdea {
+        color: white;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        flex-wrap: nowrap;
+    }
+.part5 .textdea p{
+        color: #909CAC;
+
+ 
+    }
+
+    .part5 .textdea h2{
+        color: #ffffff;
+        font-size: 20px;
+        padding: 10px;
+ 
+    }
+.part5 .basic{
+    display: flex;
+    flex-wrap: nowrap ;
+    gap:70px;
+    justify-content: center;
+    align-items: center;
+}
+
+.part5 .basic2 hr{
+    font-weight: 100;
+    color:rgb(145, 138, 138);
+}
+.part5 .basic2 p{
+    color: white;
+    font-size: 15px;
+    font-weight: 200;
+    padding: 10px;
+}
+ .part5 .visa {
+    width: 10%;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: nowrap;
+    height: 6%;
+    gap: 10px;
+ }
+ .part5 .payment {
+
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+ }
+
+
+.part5 .visa img {
+    width:60%;
+    border-radius: 10px;
+   background-color: white;
+   padding: 5px ;
+height: 60%;
+}
+.master {
+    width: 200px;
+    height: 200px;
+}
