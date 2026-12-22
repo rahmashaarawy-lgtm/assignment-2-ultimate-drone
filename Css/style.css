@@ -19,14 +19,14 @@
     background-color: #F5F3FF;
     
 }
-
+ 
 
 .navbar .list1{
     display: flex;
     flex-wrap: nowrap;
     gap: 10px;
     align-items: center;
-
+    
 }
 
 .navbar .card1 i{
@@ -35,31 +35,37 @@
     font-size: 25px;
     padding: 10px;
     border-radius: 25%;
-      width: 50px;
+    width: 50px;
     margin: auto;
     
-
+    
 }
 
 .navbar .card1{
-     display:flex;
-     flex-wrap: nowrap;
-     gap: 10px;
-     justify-content: space-around;
-     align-items: center;
-     background-color: #F5F3FF;
-     padding: 20px 30px;
-     
-     
+    display:flex;
+    flex-wrap: nowrap;
+    gap: 10px;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #F5F3FF;
+    padding: 20px 30px;
+    
+    
 }
 
 ul{
     list-style: none;
 }
 .navbar .list2 a{
-     text-decoration:none;
+    text-decoration:none;
     color: black;
     padding-right: 10px;
+}
+.list2 a:hover{
+color:#732FCA;
+}
+.navbar .list2{
+    transition: all 1s ;
 }
 
 /* end style navbar  */
@@ -84,12 +90,12 @@ position: relative;
 }
 .part1 .card2 p{
 color: white;
-font-weight: 900;
-font-size: 20px;
+font-weight: 700;
+font-size: 17px;
 background-color: #9157FE;
 border-radius: 15px;
 width: 20%;
-padding: 10px ;
+padding: 7px 0 8px 0;
 text-align: center;
 position: absolute;
 top: 50;
@@ -109,15 +115,19 @@ left: 20;
 
 .part1 .card3 .text p{
     color: #F8F1FF;
-font-weight: 900;
-font-size: 15px;
+font-weight: 700;
+font-size: 14px;
 background-color: #A684FF;
 border-radius: 15px ;
 width: 120px;
 padding: 7px ;
 text-align: center;
 margin-top: 100px;
+margin-bottom: 10px;
 
+}
+.purple{
+    color: #8E51FF;
 }
 
 .card3{
@@ -186,6 +196,16 @@ margin-top: 100px;
     padding: 5px;
     text-align: center;
     width: 90%;
+    transition: all 1s;
+}
+
+
+
+.colorone:hover {
+     transform: scale(1.1);
+}
+.colortwo:hover {
+     transform: scale(1.1);
 }
 
 .colortwo{
@@ -199,6 +219,7 @@ margin-top: 100px;
     padding:5px;
      width: 90%;
      margin: 20px;
+      transition: all 1s;
 }
 
 
@@ -219,11 +240,18 @@ margin: 50px;
 padding-top: 20px;
 
 }
+.purple2{
+    color: #6636c0;
+}
 .part2 .card4 h1{
-    margin-top: 20px;
-    padding-bottom: 10px;
+    margin-top: 40px;
+    padding-bottom: 15px;
 }
 
+
+.part2 .card4 h3{
+   font-weight: 500;
+}
 .part2 .inner-smallsection .small-section1{
 display: flex;
 flex-wrap: nowrap;
@@ -285,6 +313,28 @@ margin: 20px 0 ;
     color: #C70237;
 }
 
+.oneicon{
+    color:  #7F22FE;
+}
+
+.twoicon{
+    color:  #007595;
+}
+
+.threeicon{
+    color:#007A55 ;
+}
+ 
+.fouricon{
+    color:  #CA3500;
+}
+.fiveicon{
+    color:  #0069A8;
+}
+ .sixicon{
+    color: #C70237;
+}
+
 .part2 .item1,
 .part2 .item2,
 .part2 .item3,
@@ -321,11 +371,19 @@ justify-content: space-between;
 align-items: center;
 border-radius: 20px;
 margin-top: 50px;
+margin-bottom: 50px;
 
 
 
 }
-
+.part2 .explore-section .explore-text h4{
+    font-size: 17px;
+    color:#DDD6FF;
+}
+.part2 .explore-section .explore-text p{
+    font-size: 17px;
+    color:#DDD6FF;
+}
 .part2 .section1 .explore-section .explore-a a{
   background-color: white;
   color: #9140ed;
@@ -334,7 +392,7 @@ margin-top: 50px;
      margin-right: 25px;
      padding: 15px 30px ;
      border-radius: 20px;
-     font-size: 20px;
+     font-size: 15px;
      font-weight: 700;
     
      text-decoration: none;
@@ -357,6 +415,7 @@ margin-top: 100px;
     font-weight: 700px;
     margin: 10px ;
     font-size: 35px;
+   
 }
 .part3 .first-part p {
 
@@ -561,6 +620,7 @@ padding-top: 10px;
     background-color: white;
     
     
+    
 
 }
 .part4 .theproducts {
@@ -582,6 +642,7 @@ padding-top: 10px;
 .part4 .product .style {
      position: relative;
      text-align: center;
+     transition:all 0.3s ease-in;
 }
 .part4 .product .style p{
     background-color: #00BBA7;
@@ -601,10 +662,13 @@ padding-top: 10px;
     flex-direction: column;
     flex-wrap: nowrap;
     gap: 10px;
+   
 }
 .part4 .style2 h4{
   font-size: 25px;
 }
+
+
 .part4 .style2 button{
     padding: 10px;
     font-size: 15px;
@@ -615,6 +679,13 @@ padding-top: 10px;
     border: white solid 0px;
     margin-right: 10px;
 }
+
+
+
+.product:hover .style{
+     transform: scale(1.1);
+}
+
 
 
 
@@ -632,10 +703,12 @@ padding-top: 10px;
     padding: 30px;
     text-align: center;
     margin: 30px;
+     transition: all 1s ;
 }
 
+
 .part4 .view a{
-   
+    
     color:#A66BF1;
     text-decoration: none;
     border-radius: 30px;
@@ -644,12 +717,18 @@ padding-top: 10px;
     border: solid 2px #A66BF1 ;
     font-weight: 700;
     font-size: 15px;
+    
+}
+.view a:hover {
+    background-color: #A66BF1;
+    color: white;
 
 }
 /* 
 end of part4 */
 .part5{
     background-color: #101828;
+    padding: 10px;
 }
 
 .part5 .logo2 i{
@@ -684,15 +763,18 @@ end of part4 */
 .part5 .deatils{
     width: 25%;
     margin-left: 10px;
+    margin-right: 10px;
 }
 .part5 .deatils p{
     color: white;
-    font-size: 15px;
+    font-size: 16px;
     padding: 10px;
-
+    
 }
 
-
+.part5 .basic{
+    margin-top: 25px;
+}
 .part5 .icons2 i{
     color: white;
     background-color: #1E2939;
@@ -708,18 +790,19 @@ margin: 10px;
         color: white;
         display: flex;
         flex-direction: column;
-        gap: 10px;
+        gap: 20px;
         flex-wrap: nowrap;
+        
     }
 .part5 .textdea p{
         color: #909CAC;
-
+     
  
     }
 
     .part5 .textdea h2{
         color: #ffffff;
-        font-size: 20px;
+        font-size: 18px;
         padding: 10px;
  
     }
@@ -733,7 +816,11 @@ margin: 10px;
 
 .part5 .basic2 hr{
     font-weight: 100;
-    color:rgb(145, 138, 138);
+    color:#1721364e;
+    margin: 50px;
+    border: none;
+    border: 2px solid #1e29425b;
+
 }
 .part5 .basic2 p{
     color: white;
@@ -742,30 +829,39 @@ margin: 10px;
     padding: 10px;
 }
  .part5 .visa {
-    width: 10%;
-    padding: 10px;
+    width: 15%;
+    padding: 8px;
     border-radius: 10px;
     display: flex;
     flex-wrap: nowrap;
     height: 6%;
-    gap: 10px;
+    gap: 15px;
  }
  .part5 .payment {
 
     display: flex;
     flex-wrap: nowrap;
     justify-content: space-around;
+    margin:10px;
  }
 
 
 .part5 .visa img {
-    width:60%;
-    border-radius: 10px;
+    width:100%;
+    border-radius: 5px;
    background-color: white;
-   padding: 5px ;
-height: 60%;
+   
+height: 80%;
+padding: 7px;
 }
-.master {
-    width: 200px;
-    height: 200px;
+
+.textdea p:hover{
+    color:white;
 }
+
+.textda {
+    transition: all 5s ease-in ;
+}
+
+
+
